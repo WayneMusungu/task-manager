@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+develop-eggs/
+*.egg-info/
+.installed.cfg
+ENV/
+env/
+venv/
+.venv/
+lib/
+lib64/
+parts/
+var/
+sdist/
+wheels/
+
+# Django
+*.log
+*.pot
+media/ # The folder where user-uploaded media files are stored
+static/ # The folder where `collectstatic` puts all static files (if not using a CDN)
+local_settings.py # For environment-specific settings (e.g., local database configs)
+
+# Database
+db.sqlite3
+
+# IDE and OS Files
+.idea/ # For PyCharm and other JetBrains IDEs
+.vscode/
+.DS_Store # macOS files
+Thumbs.db # Windows files
+
+# Environment variables
+.env
